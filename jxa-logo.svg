@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <radialGradient id="rb" cx="28%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#9aaabb"/>
+      <stop offset="50%" stop-color="#344558"/>
+      <stop offset="100%" stop-color="#0e1824"/>
+    </radialGradient>
+    <radialGradient id="rb2" cx="28%" cy="22%" r="75%">
+      <stop offset="0%" stop-color="#7a8898"/>
+      <stop offset="50%" stop-color="#263645"/>
+      <stop offset="100%" stop-color="#0a1018"/>
+    </radialGradient>
+    <radialGradient id="eyeB" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="20%" stop-color="#ff4400"/>
+      <stop offset="55%" stop-color="#aa1100"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </radialGradient>
+    <radialGradient id="egB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff3300" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#ff0000" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="gB"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+
+  <!-- Onix rearing up, C-shape, tail curled at bottom-right -->
+
+  <!-- TAIL TIP -->
+  <polygon points="248,278 260,262 268,272 256,286" fill="url(#rb2)" stroke="#1a2535" stroke-width="1.5"/>
+
+  <!-- TAIL SEGMENT 5 -->
+  <circle cx="238" cy="252" r="11" fill="url(#rb2)"/>
+  <!-- TAIL SEGMENT 4 -->
+  <circle cx="248" cy="228" r="14" fill="url(#rb2)"/>
+  <!-- CONNECTORS -->
+  <ellipse cx="244" cy="240" rx="9" ry="7" fill="url(#rb2)"/>
+  <ellipse cx="252" cy="216" rx="10" ry="7" fill="url(#rb2)" transform="rotate(20,252,216)"/>
+
+  <!-- SEGMENT 3 -->
+  <circle cx="254" cy="196" r="18" fill="url(#rb)" stroke="#1a2535" stroke-width="1.5"/>
+  <path d="M240 190 C248 196 258 194 264 199" stroke="#cc1500" stroke-width="1.2" fill="none" opacity="0.4" filter="url(#gB)"/>
+  <ellipse cx="250" cy="178" rx="12" ry="9" fill="url(#rb2)" transform="rotate(-10,250,178)"/>
+
+  <!-- SEGMENT 2 -->
+  <circle cx="240" cy="156" r="22" fill="url(#rb)" stroke="#1a2535" stroke-width="1.5"/>
+  <path d="M222 150 C232 156 244 153 252 158" stroke="#dd1a00" stroke-width="1.5" fill="none" opacity="0.4" filter="url(#gB)"/>
+  <ellipse cx="225" cy="136" rx="14" ry="10" fill="url(#rb2)" transform="rotate(-25,225,136)"/>
+
+  <!-- SEGMENT 1 -->
+  <circle cx="202" cy="118" r="27" fill="url(#rb)" stroke="#1a2535" stroke-width="1.5"/>
+  <path d="M180 111 C192 117 206 114 215 120" stroke="#ff2200" stroke-width="1.5" fill="none" opacity="0.45" filter="url(#gB)"/>
+  <path d="M182 127 C194 132 208 130 218 135" stroke="#cc1500" stroke-width="1" fill="none" opacity="0.35"/>
+  <ellipse cx="174" cy="100" rx="17" ry="12" fill="url(#rb2)" transform="rotate(-40,174,100)"/>
+
+  <!-- HEAD -->
+  <ellipse cx="138" cy="74" rx="62" ry="56" fill="url(#rb)" stroke="#1a2535" stroke-width="2.5"/>
+
+  <!-- Head rock cracks -->
+  <path d="M96 64 C112 70 130 66 140 73" stroke="#ff2200" stroke-width="2" fill="none" opacity="0.5" filter="url(#gB)"/>
+  <path d="M142 65 C156 71 172 67 184 74" stroke="#dd1800" stroke-width="1.5" fill="none" opacity="0.4" filter="url(#gB)"/>
+  <path d="M100 84 C116 89 132 86 144 92" stroke="#bb1200" stroke-width="1.2" fill="none" opacity="0.35"/>
+
+  <!-- Horn - sharp -->
+  <polygon points="138,18 150,60 126,60" fill="#16202e" stroke="#2a3848" stroke-width="2"/>
+  <path d="M138 22 L134 56" stroke="#445566" stroke-width="1.2" opacity="0.5"/>
+  <path d="M138 22 L142 56" stroke="#445566" stroke-width="1.2" opacity="0.5"/>
+  <!-- Lava vein in horn -->
+  <path d="M138 26 L136 54" stroke="#ff2200" stroke-width="1.2" opacity="0.6" filter="url(#gB)"/>
+
+  <!-- Eye glow -->
+  <circle cx="116" cy="68" r="28" fill="url(#egB)"/>
+  <circle cx="162" cy="65" r="18" fill="url(#egB)" opacity="0.5"/>
+
+  <!-- Near eye -->
+  <circle cx="116" cy="68" r="20" fill="#06020a"/>
+  <circle cx="116" cy="68" r="14" fill="url(#eyeB)"/>
+  <circle cx="116" cy="68" r="5" fill="#020000"/>
+  <circle cx="109" cy="60" r="4" fill="white" opacity="0.65"/>
+
+  <!-- Far eye -->
+  <circle cx="162" cy="65" r="13" fill="#06020a"/>
+  <circle cx="162" cy="65" r="9" fill="url(#eyeB)"/>
+  <circle cx="162" cy="65" r="3.5" fill="#020000"/>
+  <circle cx="157" cy="59" r="3" fill="white" opacity="0.55"/>
+
+  <!-- Mouth -->
+  <path d="M88 108 C108 117 135 115 158 108" stroke="#1a2535" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <polygon points="105,110 110,128 115,110" fill="#16202e" stroke="#222e3e" stroke-width="1"/>
+</svg>

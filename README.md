@@ -1,4 +1,23 @@
-# JXA-Persistency
+<h1 align="center">JXA-Persistency</h1>
+
+<p align="center">
+  <img src="jxa-logo.svg" alt="JXA-Persistency" width="200"/>
+</p>
+
+<p align="center">MacOS office sandbox escape + persistency via JXA login item abuse.</p>
+
+<p align="center">
+  <a href="https://github.com/forefy/JXA-Persistency/issues/new"><img alt="Issues" src="https://img.shields.io/github/issues-raw/forefy/JXA-Persistency"></a>
+  <img alt="Code size" src="https://img.shields.io/github/languages/code-size/forefy/JXA-Persistency">
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/forefy/JXA-Persistency">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-Catalina%20→%20Tahoe-black?logo=apple">
+  <img alt="Language" src="https://img.shields.io/badge/language-JXA%20%2F%20JavaScript-yellow">
+  <a href="https://twitter.com/forefy"><img alt="Follow on X" src="https://img.shields.io/twitter/follow/forefy.svg?logo=twitter"></a>
+</p>
+
+<p align="center">
+  <a href="https://t.me/forefy_t" title="Telegram DM">Telegram DM</a>
+</p>
 
 MacOS office sandbox escape + persistency, written using JXA and the Objective-C bridge. Based on Patrick Wardle's research [here](https://objective-see.com/blog/blog_0x4B.html), I didn't find any PoC so I wrote one in JXA (Javascript for Automation), that can also integrate with Objective-C.
 
