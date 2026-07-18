@@ -4,7 +4,7 @@
   <img src="jxa-logo.svg" alt="JXA-Persistency" width="200"/>
 </p>
 
-<p align="center">MacOS office sandbox escape + persistency via JXA login item abuse.</p>
+<p align="center">Old MacOS office sandbox escape + persistency via JXA login item abuse.</p>
 
 <p align="center">
   <a href="https://github.com/forefy/JXA-Persistency/issues/new"><img alt="Issues" src="https://img.shields.io/github/issues-raw/forefy/JXA-Persistency"></a>
