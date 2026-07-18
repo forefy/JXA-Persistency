@@ -10,7 +10,6 @@
   <a href="https://github.com/forefy/JXA-Persistency/issues/new"><img alt="Issues" src="https://img.shields.io/github/issues-raw/forefy/JXA-Persistency"></a>
   <img alt="Code size" src="https://img.shields.io/github/languages/code-size/forefy/JXA-Persistency">
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/forefy/JXA-Persistency">
-  <img alt="macOS" src="https://img.shields.io/badge/macOS-Catalina%20→%20Tahoe-black?logo=apple">
   <img alt="Language" src="https://img.shields.io/badge/language-JXA%20%2F%20JavaScript-yellow">
   <a href="https://twitter.com/forefy"><img alt="Follow on X" src="https://img.shields.io/twitter/follow/forefy.svg?logo=twitter"></a>
 </p>
@@ -66,5 +65,3 @@ zip -r '~$a.zip' LaunchAgents/
 ```
 osascript -l JavaScript -e 'ObjC.import("CoreFoundation");ObjC.import("CoreServices");var u=ObjC.unwrap($.NSUserName());var c=$.CFStringCreateWithCString(0,"/Users/"+u+"/Library/~$a.zip",0);var r=$.CFStringCreateWithFormat($.kCFAllocatorDefault,null,c);var a=$.CFURLCreateWithFileSystemPath($.kCFAllocatorDefault,r,$.kCFURLPOSIXPathStyle,1);var l=$.LSSharedFileListCreate($.kCFAllocatorDefault,$.kLSSharedFileListSessionLoginItems,null);$.LSSharedFileListInsertItemURL(l,$.kLSSharedFileListItemLast,null,null,a,null,null);'
 ```
-
-Tested on Catalina, Mojave, Monterey, Ventura, Sequoia, Tahoe - supports both x86_64 and arm64 (Apple Silicon).
